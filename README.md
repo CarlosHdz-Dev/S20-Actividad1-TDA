@@ -5,7 +5,6 @@
 ### 📚 Asignatura: Estructura de Datos  
 ### 👨‍🏫 Docente: Joaquin Fernando Aguilar 
 ### 👨‍🎓 Estudiante: Carlos Hernandez  
-### 📅 Fecha: 7 de septiembre de 2025
 
 ---
 
@@ -15,7 +14,7 @@
 
 ### ✨ Introducción
 
-En el desarrollo de la presente actividad se implementó una aplicación de consola en Java que permite la gestión de productos utilizando el concepto de Tipo de Dato Abstracto (TDA). El objetivo principal fue afianzar los conocimientos sobre encapsulamiento, abstracción y manipulación de colecciones, aplicando buenas prácticas de programación y validación de datos.
+En el desarrollo de la presente actividad implementé una aplicación de consola en Java que permite la gestión de productos utilizando el concepto de Tipo de Dato Abstracto (TDA). El objetivo principal fue afianzar los conocimientos adquiridos en clase sobre encapsulamiento, abstracción y manipulación de colecciones, aplicando buenas prácticas de programación y validación de datos.
 
 ---
 
@@ -53,6 +52,6 @@ La realización de esta actividad me permitió fortalecer las competencias en el
    java App
    ```
 
-¡Listo! Ahora puedes usar la aplicación desde cualquier computadora con Java instalado. 🚀
+¡Listo! Ahora puedes ejecutar la aplicación desde cualquier computadora con Java instalado. 🚀
 
 ---
