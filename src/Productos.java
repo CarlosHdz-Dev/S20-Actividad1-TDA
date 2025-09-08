@@ -53,7 +53,7 @@ class Productos {
                 break;
             } else {
                 System.out.println("Por favor, ingrese un valor numérico válido para el precio.");
-                sc.next(); // limpiar entrada inválida
+                sc.next(); 
             }
         }
 
@@ -65,11 +65,11 @@ class Productos {
                 break;
             } else {
                 System.out.println("Por favor, ingrese un número entero válido para la cantidad.");
-                sc.next(); // limpiar entrada inválida
+                sc.next();
             }
         }
 
-        sc.nextLine(); // limpiar buffer
+        sc.nextLine();
         System.out.print("Ingrese categoría del producto: ");
         this.categoria = sc.nextLine();
     }
