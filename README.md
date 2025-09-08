@@ -1,18 +1,57 @@
-## Getting Started
+# 🎓 UNIVERSIDAD IUDIGITAL DE ANTIOQUIA
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+## 🏛️ Facultad de Ingeniería  
+### 💻 Programa: Ingeniería de Software y Datos 
+### 📚 Asignatura: Estructura de Datos  
+### 👨‍🏫 Docente: Joaquin Fernando Aguilar 
+### 👨‍🎓 Estudiante: Carlos Hernandez  
 
-## Folder Structure
+---
 
-The workspace contains two folders by default, where:
+## 📝 Actividad S21: TDA Productos
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+---
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+### ✨ Introducción
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+En el desarrollo de la presente actividad implementé una aplicación de consola en Java que permite la gestión de productos utilizando el concepto de Tipo de Dato Abstracto (TDA). El objetivo principal fue afianzar los conocimientos adquiridos en clase sobre encapsulamiento, abstracción y manipulación de colecciones, aplicando buenas prácticas de programación y validación de datos.
 
-## Dependency Management
+---
 
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+### 🎥 Enlace a video explicativo
+
+[🔗 Ver video explicativo en YouTube](AQUI_TU_ENLACE_DE_YOUTUBE)
+
+---
+
+### 🏁 Conclusión
+
+La realización de esta actividad me permitió fortalecer las competencias en el diseño e implementación de estructuras de datos, así como en la validación de entradas y el manejo de excepciones en Java. Estas habilidades resultan esenciales en la formación académica y en el desempeño profesional, ya que me permitirán desarrollar aplicaciones robustas, seguras y fáciles de mantener. El dominio de los TDA y la programación orientada a objetos contribuye significativamente a la capacidad de resolver problemas complejos y a la adaptación a los retos tecnológicos del entorno laboral actual.
+
+---
+
+### 💻 ¿Cómo ejecutar el proyecto desde cualquier PC?
+
+1. **Asegúrate de tener Java instalado**  
+   Descarga e instala el [JDK de Java](https://www.oracle.com/java/technologies/downloads/) si aún no lo tienes.
+
+2. **Descarga o clona el repositorio del proyecto**  
+   ```bash
+   git clone https://github.com/CarlosHdz-Dev/S20-Actividad1-TDA.git
+   ```
+
+3. **Compila los archivos Java**  
+   ```bash
+   cd S20-Actividad1-TDA/src
+   javac -d ../bin *.java
+   ```
+
+4. **Ejecuta la aplicación**  
+   ```bash
+   cd ../bin
+   java App
+   ```
+
+¡Listo! Ahora puedes ejecutar la aplicación desde cualquier computadora con Java instalado. 🚀
+
+---
