@@ -20,7 +20,7 @@ En el desarrollo de la presente actividad implementé una aplicación de consola
 
 ### 🎥 Enlace a video explicativo
 
-[🔗 Ver video explicativo en YouTube](AQUI_TU_ENLACE_DE_YOUTUBE)
+[🔗 Ver video explicativo en YouTube](https://youtu.be/x0Ge5ImQYN4)
 
 ---
 
